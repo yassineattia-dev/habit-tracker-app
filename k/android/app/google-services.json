@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "355880455688",
+    "project_id": "xhab-e6d16",
+    "storage_bucket": "xhab-e6d16.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:355880455688:android:0d9044284468adb4604bbd",
+        "android_client_info": {
+          "package_name": "com.example.k"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQfLrMye8s4_U_dJvBe4q48NursM9ugKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
